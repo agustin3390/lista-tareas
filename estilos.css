@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    background: url(./imagenes/fondo.pantalla.jpg) no-repeat center center/cover;
+}
+
+.contenedor{
+    width: 700px;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 40px;
+    border: 4px solid black;
+    border-radius: 30px;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#input-tareas {
+    width: 80%;
+    height: 50px;
+    margin: 20px;
+    padding: 10px;
+    border: 5px solid #404040;
+    border-radius: 20px;
+    font-size: 25px;
+}
+
+button {
+    width: 150px;
+    height: 60px;
+    padding: 10px;
+    color: white;
+    background-color: #1312a8;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+#lista-tareas{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.tarea {
+    width: 100%;
+    min-height: 70px;
+    font-size: 25px;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #407ba6;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.tarea.completada {
+    text-decoration: line-through;
+    background-color: black;
+    border: none;
+}
+
+.tarea p {
+    max-width: 350px;
+    margin: 10px;
+}
+
+.tarea i {
+    margin: 5px;
+    padding: 10px;
+}
+
+.icono-completado {
+    color: rgb(0, 255, 0);
+}
+
+.icono-eliminado {
+    color: white;
+}
+
+.icono-completado:hover,
+.icono-eliminado:hover {
+    background-color: rgba(255, 255, 255, 0.523);
+}
+
+.iconos {
+    cursor: pointer;
+}
